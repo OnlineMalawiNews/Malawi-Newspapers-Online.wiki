@@ -1,0 +1,1 @@
+[ DailyMalawi.com](http://www.dailymalawi.com) has covered its fascinating namesake without fear or favour, with insight, accuracy, thoroughness and a well rounded perspective on a variety of subjects – be it the economy, politics, lifestyle, the arts, entertainment, travel, science, technology or health.
